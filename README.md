@@ -9,9 +9,9 @@
 
 | 컴퓨터 | 파일 |
 |---|---|
-| 윈도우 | `KartToChampion-…-win-x64.zip` |
-| 맥 (M1·M2·M3·M4 등 애플 실리콘) | `KartToChampion-…-mac-arm64.zip` |
-| 맥 (인텔) | `KartToChampion-…-mac-x64.zip` |
+| 윈도우 | `KartToChampion-win-x64.zip` |
+| 맥 (M1·M2·M3·M4 등 애플 실리콘) | `KartToChampion-mac-arm64.zip` |
+| 맥 (인텔) | `KartToChampion-mac-x64.zip` |
 
 ## 실행 방법
 
